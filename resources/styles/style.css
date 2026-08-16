@@ -5,7 +5,7 @@
 
 :root {
     --color-text: #134E71;
-    --color-background: #F5FAFD;
+    --color-background: #FAFCFD;
     --color-highlights: #8FCFEC;
     --color-navBarA: #2E9BD6;
     scrollbar-width: thin;
@@ -39,6 +39,10 @@ footer {
     font-size: 15px;
     padding: 10px;
     text-decoration: none;
+}
+
+.topnav a.active {
+    color: var(--color-highlights);
 }
 
 .topnav a:hover {
